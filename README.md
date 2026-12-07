@@ -1,4 +1,5 @@
 # Salary Slip Generator
+**Live Demo:** https://smart-payslip-portal.lovable.app
 
 **Software Engineering – Project-Based Learning (PBL)**
 A cloud-based payroll and payslip automation system that calculates salaries and produces downloadable PDF salary slips, with role-based access.
